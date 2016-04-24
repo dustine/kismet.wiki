@@ -39,6 +39,8 @@ These are kinda ordered but kinda not at the same time.
   - [ ] Better description of the mod and its features
   - [x] FAQ
 - [ ] Rename it to Gimme a Challenge/Goal ?
+- [ ] Add Credits and Thank you
+  - [ ] on the moddata.info too
 - [ ] :blue_heart: 
 
 |            |   display?? |            |
