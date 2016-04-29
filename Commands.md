@@ -19,8 +19,8 @@ All commands listed bellow can be run from any source that has permission to run
 | -----------       | ----        
 | `block <item>`    | Adds `item` into the target blacklist
 | `pardon <item>`   | Removes `item` from the target blacklist
-| `block <item>`    | Adds `item` as a forced target (whitelist)
-| `pardon <item>`   | Removes `item` from the forced target list
+| `force <item>`    | Adds `item` as a forced target (whitelist)
+| `unforce <item>`   | Removes `item` from the forced target list
 | `refresh`         | Forces the target library to recompile. This happens automatically when mod configs are changed
 | `dump <list>`     | Dumps into chat the contents of `<list>` (`database`, `library`, `forced`, `blacklist`, `hidden`)
 | `serverOnlyReset` | Resets the target database without subtype unfolding, avoiding network load but leading to a more limited target database
