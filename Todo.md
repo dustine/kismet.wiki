@@ -2,8 +2,10 @@
 These are kinda ordered but kinda not at the same time.
 - [x] All the stuff I did before I wrote this to-do list 
 - [ ] Client-side GUI that shows the current target as an ItemStack
+  - [x] GUI
+  - [x] Show any info about the target/goal
   - [ ] Highlight squares in inventory that have target
-- [ ] Test if OP logging in does fix a newly baked dedicated server
+- [x] Test if OP logging in does fix a newly baked dedicated server [It doesn't]
   - [ ] Add it if it doesn't
 - [ ] Sync server configurations with client to prevent desyncs
 - [ ] Make the rendered item translucent, if possible
@@ -11,22 +13,23 @@ These are kinda ordered but kinda not at the same time.
   - [ ] `Block`/`Pardon`/`Force`/`Release`
   - [ ] `Block`/`Pardon`/`Force`/`Release` `<item>`
   - [ ] `serverOnlyReset`
-- [ ] Fix existing commands
-  - [ ] `reset` (requires better console output and feedback)
-  - [ ] `dump`
-  - [ ] `refresh`
+- [x] Fix existing commands
+  - [x] `reset` 
+  - [x] `dump`
+  - [x] `refresh`
+- [ ] More user feedback during command use
 - [ ] Better models
   - [ ] Make it less boring
-  - [ ] Less hackish green chill display
+  - [x] Less hackish green chill display
 - [ ] Test in 1.9 modpacks (or internal mod testing)
   * [ ] Aliasedd block/items
   * [ ] Big-ass mods (lots of items/blocks)
 - [ ] Test if dedicated servers don't eff up my code, I mean c'mon the subtype flag not working properly made me want to kill someone
 - [ ] Test LAN
-- [ ] Tweak the crafting recipes
-  - [ ] Key needs recipe
-  - [ ] How to differentiate display recipes?
-  - [ ] Is a rabbit foot a good idea??
+- [x] Tweak the crafting recipes
+  - [x] Key needs recipe
+  - [x] How to differentiate display recipes?
+  - [x] Is a rabbit foot a good idea?? [Nope]
 - [ ] I18n is dead, do necromancy on it
   - [ ] Update en-US.lang
   - [ ] Put some of the GUI strings into .lang
@@ -41,16 +44,4 @@ These are kinda ordered but kinda not at the same time.
 - [ ] Rename it to Gimme a Challenge/Goal ?
 - [ ] Add Credits and Thank you
   - [ ] on the moddata.info too
-- [ ] :blue_heart: 
-
-|            |   display?? |            |
-|:----------:|:-----------:|:----------:|
-| emerald    | quartz      | diamond    |
-| redstone   | slab        | redstone   |
-| lapisBlock | rabbit foot | lapisBlock |
-
-|            |   key?     |            |
-|:----------:|:----------:|:----------:|
-| goldIngot  |            |            |
-| emerald    | goldIngot  | goldIngot  |
-| goldIngot  |            | goldNugget |
+- [ ] :blue_heart:
