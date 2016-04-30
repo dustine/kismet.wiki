@@ -1,10 +1,10 @@
 # To-do
 These are kinda ordered but kinda not at the same time.
 - [x] All the stuff I did before I wrote this to-do list 
-- [ ] Client-side GUI that shows the current target as an ItemStack
+- [x] Client-side GUI that shows the current target as an ItemStack
   - [x] GUI
   - [x] Show any info about the target/goal
-  - [ ] Highlight squares in inventory that have target
+  - [x] Highlight squares in inventory that have target
 - [x] Test if OP logging in does fix a newly baked dedicated server [It doesn't]
   - [ ] Add it if it doesn't
 - [ ] Sync server configurations with client to prevent desyncs
