@@ -4,23 +4,23 @@ Use with `/kismet <command>`. `<>` denotes required, `[]` denotes optional. All 
 ## Player bound commands
 Commands listed here can only be run **in-game** by a player (no FakePlayer, no command block, no server console). The player must additionally have enough permissions to run the `/kismet` command.
 
-| Command    | Description 
-| ----       | ----        
-| `reset`    | Resets the target database (required after recipe and/or mod changes) 
-| `block`    | Adds the currently help item to the target blacklist                                
-| `pardon`   | Removes the currently help item from the target blacklist 
-| `force`    | Adds the currently help item as a forced target (whitelist)                       
-| `unforce`  | Removes the currently help item from the forced target list    
+| Command   | Description 
+| ----      | ----        
+| `reset`   | Resets the target database (required after recipe and/or mod changes) 
+| `block`   | Adds the currently help item to the target filter
+| `pardon`  | Removes the currently help item from the target filter
+| `force`   | Adds the currently help item as a forced target                    
+| `unforce` | Removes the currently help item from the forced target list    
 
 ## Other commands
 All commands listed bellow can be run from any source that has permission to run the `/kismet` command.
 
 | Command           | Description 
 | -----------       | ----        
-| `block <item>`    | Adds `item` into the target blacklist
-| `pardon <item>`   | Removes `item` from the target blacklist
-| `force <item>`    | Adds `item` as a forced target (whitelist)
-| `unforce <item>`   | Removes `item` from the forced target list
+| `block <item>`    | Adds `item` into the target filter
+| `pardon <item>`   | Removes `item` from the target filter
+| `force <item>`    | Adds `item` as a forced target
+| `unforce <item>`  | Removes `item` from the forced target list
 | `refresh`         | Forces the target library to recompile. This happens automatically when mod configs are changed
 | `dump <list>`     | Dumps into chat the contents of `list` (`blacklist`, `database`, `library`, `override`, `savedata`)
 | `serverOnlyReset` | Resets the target database without subtype unfolding, avoiding network load but leading to a more limited target database
