@@ -31,15 +31,15 @@ These are kinda ordered but kinda not at the same time.
   - [x] How to differentiate display recipes?
   - [x] Is a rabbit foot a good idea?? [Nope]
 - [ ] I18n is dead, do necromancy on it
-  - [ ] Update en-US.lang
+  - [x] Update en-US.lang
   - [ ] Put some of the GUI strings into .lang
   - [ ] Add pt-PT? :stuck_out_tongue_winking_eye: 
-- [ ] JEI Description fields outdated and missing
-- [ ] Downgrade the javacode so it can run in 1.6 (why :cry:)
+- [x] JEI Description fields outdated and missing
+- [ ] <strike>Downgrade the javacode so it can run in 1.6 (why :cry:)</strike>
 - [ ] Make this presentable
   - [ ] Images
   - [ ] Main mod GIF
-  - [ ] Better description of the mod and its features
+  - [x] Better description of the mod and its features
   - [x] FAQ
 - [ ] Rename it to Gimme a Challenge/Goal ?
 - [ ] Add Credits and Thank you
