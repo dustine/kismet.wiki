@@ -7,12 +7,12 @@ These are kinda ordered but kinda not at the same time.
   - [x] Highlight squares in inventory that have target
 - [x] Test if OP logging in does fix a newly baked dedicated server [It doesn't]
   - [ ] Add it if it doesn't
-- [ ] Sync server configurations with client to prevent desyncs
+- [x] Sync server configurations with client to prevent desyncs
 - [ ] Make the rendered item translucent, if possible
 - [ ] Add missing commands
   - [ ] `Block`/`Pardon`/`Force`/`Release`
   - [ ] `Block`/`Pardon`/`Force`/`Release` `<item>`
-  - [ ] `serverOnlyReset`
+  - [x] `serverOnlyReset`
 - [x] Fix existing commands
   - [x] `reset` 
   - [x] `dump`
@@ -24,7 +24,7 @@ These are kinda ordered but kinda not at the same time.
 - [ ] Test in 1.9 modpacks (or internal mod testing)
   * [ ] Aliasedd block/items
   * [ ] Big-ass mods (lots of items/blocks)
-- [ ] Test if dedicated servers don't eff up my code, I mean c'mon the subtype flag not working properly made me want to kill someone
+- [x] Test if dedicated servers don't eff up my code, I mean c'mon the subtype flag not working properly made me want to kill someone
 - [ ] Test LAN
 - [x] Tweak the crafting recipes
   - [x] Key needs recipe
@@ -35,7 +35,7 @@ These are kinda ordered but kinda not at the same time.
   - [ ] Put some of the GUI strings into .lang
   - [ ] Add pt-PT? :stuck_out_tongue_winking_eye: 
 - [x] JEI Description fields outdated and missing
-- [ ] <strike>Downgrade the javacode so it can run in 1.6 (why :cry:)</strike>
+- [x] <strike>Downgrade the javacode so it can run in 1.6 (why :cry:)</strike> (with Forge now officially backing 1.8, even if people are not agreeing with Lex, I don't see a need to do this anymore)
 - [ ] Make this presentable
   - [ ] Images
   - [ ] Main mod GIF
