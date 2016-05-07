@@ -1,7 +1,5 @@
 # Note for Servers
-Because of current limitations on the Minecraft engine, when starting a new save on dedicated servers the target database won't be generated until:
- 1. An OP logins into the server;
- 2. A currently online OP runs the `/kismet reset` command.
+Because of current limitations on the Minecraft engine, when starting a new save on dedicated servers the target database won't be generated until a currently online OP runs the `/kismet reset` command. Running it from the server console won't work, it has to be done from a client-hosting process.
 
 Most, if not any, of the mod features won't work properly until this is done. This is noticeable by any displays in the world having the crystals darkened out, as in the following picture.
 
