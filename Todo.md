@@ -6,12 +6,12 @@ These are kinda ordered but kinda not at the same time.
   - [x] Show any info about the target/goal
   - [x] Highlight squares in inventory that have target
 - [x] Test if OP logging in does fix a newly baked dedicated server [It doesn't]
-  - [ ] Add it if it doesn't
+  - [x] <strike>Add it if it doesn't</strike>
 - [x] Sync server configurations with client to prevent desyncs
 - [ ] Make the rendered item translucent, if possible
-- [ ] Add missing commands
-  - [ ] `Block`/`Pardon`/`Force`/`Release`
-  - [ ] `Block`/`Pardon`/`Force`/`Release` `<item>`
+- [x] Add missing commands
+  - [x] `Block`/`Pardon`/`Force`/`Release`
+  - [x] `Block`/`Pardon`/`Force`/`Release` `<item>`
   - [x] `serverOnlyReset`
 - [x] Fix existing commands
   - [x] `reset` 
